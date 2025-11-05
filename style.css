@@ -7,9 +7,25 @@
   font-family: "Sansation", sans-serif;
 }
 
-#link{
+#link, #link-telegram{
   text-decoration: none;
   color: white;
+}
+
+#link-telegram:hover{
+  color: #000 !important;
+}
+
+#link-telegram:hover span{
+  color: blue !important;
+}
+
+#link:hover{
+  color: #000 !important;
+}
+
+#link:hover span{
+  color: blueviolet !important;
 }
 
 #features{
